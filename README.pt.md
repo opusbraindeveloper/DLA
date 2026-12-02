@@ -6,6 +6,8 @@ O DLA é um aplicativo de código aberto para baixar **vídeos públicos individ
 
 **[Baixar o pacote para Ubuntu](https://github.com/opusbraindeveloper/DLA/releases/latest)** · [Código desta versão](https://github.com/opusbraindeveloper/DLA/tree/v0.3.0-dev16-youtube4) · [Capturas em inglês e espanhol](docs/capturas/README.md)
 
+[Visão original e como continuar o DLA](docs/vision.pt.md)
+
 ![Tela de revisão do DLA, com a interface em inglês](docs/capturas/review-en.png)
 
 ## Instalação e uso

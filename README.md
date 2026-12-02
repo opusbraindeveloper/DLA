@@ -6,6 +6,8 @@ DLA is an open-source desktop app for saving **individual public YouTube videos*
 
 **[Download the Ubuntu installer](https://github.com/opusbraindeveloper/DLA/releases/latest)** · [Source code for this release](https://github.com/opusbraindeveloper/DLA/tree/v0.3.0-dev16-youtube4) · [Screenshots in English and Spanish](docs/capturas/README.md)
 
+[Project vision and forks](docs/vision.md)
+
 ![DLA reviewing a public YouTube video, with thumbnail and quality selector](docs/capturas/review-en.png)
 
 ## Install on Ubuntu

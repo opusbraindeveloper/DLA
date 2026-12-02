@@ -6,6 +6,8 @@ DLA est une application libre pour télécharger **des vidéos YouTube publiques
 
 **[Télécharger le paquet Ubuntu](https://github.com/opusbraindeveloper/DLA/releases/latest)** · [Code source de cette version](https://github.com/opusbraindeveloper/DLA/tree/v0.3.0-dev16-youtube4) · [Captures en anglais et en espagnol](docs/capturas/README.md)
 
+[Vision initiale et possibilités de reprise](docs/vision.fr.md)
+
 ![Écran de révision de DLA, interface en anglais](docs/capturas/review-en.png)
 
 ## Installation et utilisation
