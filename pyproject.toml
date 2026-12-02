@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-drive-direct-folder-downloader"
+version = "0.3.0.dev16"
+description = "Durable local downloader for public Google Drive folders"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+dependencies = ["requests==2.32.5", "beautifulsoup4==4.14.2", "urllib3==2.5.0"]
+
+[project.scripts]
+drive-downloader = "drive_downloader.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["drive_downloader*"]
+
+[tool.setuptools.package-data]
+drive_downloader = ["static/*", "backends/*.whl", "gallery_runtime/*"]

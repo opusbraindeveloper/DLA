@@ -1,0 +1,13 @@
+--- a/gi/gimodule.c
++++ b/gi/gimodule.c
+@@ -2575,0 +2576,3 @@
++    /* DLA private rebuild verification, 2026-11-06. */
++    if (PyModule_AddStringConstant(module, "_dla_rebuild_probe", "dla-pygobject-c-rebuilt-20261106") < 0)
++        return -1;
+--- a/gi/__init__.py
++++ b/gi/__init__.py
+@@ -40,0 +41,4 @@
++# DLA private replacement verification, 2026-11-06.
++if getattr(_gi, "_dla_rebuild_probe", None) != "dla-pygobject-c-rebuilt-20261106":
++    raise ImportError("DLA rebuilt PyGObject C marker missing")
++sys.stderr.write("DLA_PYGOBJECT_REBUILT_PYTHON_AND_C_OK\n")

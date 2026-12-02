@@ -1,0 +1,108 @@
+{
+  "fixture": {
+    "mpd_timescale": 48000
+  },
+  "observed": {
+    "init": {
+      "mdhd": {
+        "timescale": 48000
+      }
+    },
+    "stream": {
+      "time_base": "1/48000"
+    },
+    "mpd": {
+      "media_presentation_duration": "1/10",
+      "segment_timeline_ticks": [
+        3072,
+        4096,
+        512
+      ],
+      "segment_timeline_sum_ticks": 7680
+    },
+    "packets": [
+      {
+        "ordinal": 0,
+        "pts": -1024,
+        "dts": -1024,
+        "ffprobe_duration": null,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "e9be6906a2de4a99a7063c343c393b5bf294d3c78110001804c4c144556f8fde",
+        "skip_samples": 1024
+      },
+      {
+        "ordinal": 1,
+        "pts": 0,
+        "dts": 0,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "f04eb7ecca4b90e6a2c88feafefc46cf44392498cfacd9ae64a1542ff47f7287"
+      },
+      {
+        "ordinal": 2,
+        "pts": 1024,
+        "dts": 1024,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "262b6c653c033cf0c90d2ec1b00f759e92e9e9f6961177bbc701f37e86f3f859"
+      },
+      {
+        "ordinal": 3,
+        "pts": 2048,
+        "dts": 2048,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "d815d88ea22d682272e79e42daf4c58874cadc5ebbaa81e74f51b7db1ec38a2e"
+      },
+      {
+        "ordinal": 4,
+        "pts": 3072,
+        "dts": 3072,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "d6f26b16f4208320cd6189d692c5cb7b0c6474fa0da9edaaa91f11a95b48f096"
+      },
+      {
+        "ordinal": 5,
+        "pts": 4096,
+        "dts": 4096,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "8320134f4631ce2f2904aa73d76ae285c63ec1c2841d66307e0f1055392bd190"
+      },
+      {
+        "ordinal": 6,
+        "pts": 5120,
+        "dts": 5120,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "0cb4b5b533a2fe842fc3bd656cc0bf2029db2605e4f72e104f74e5089e97550e"
+      },
+      {
+        "ordinal": 7,
+        "pts": 6144,
+        "dts": 6144,
+        "ffprobe_duration": 1024,
+        "container_duration": 1024,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "f5a7e8a7570e46f8295def52048e1ea3106b73180fa63704a6a332267f29094b"
+      },
+      {
+        "ordinal": 8,
+        "pts": 7168,
+        "dts": 7168,
+        "ffprobe_duration": 1024,
+        "container_duration": 512,
+        "container_duration_source": "tfhd.default_sample_duration",
+        "payload_sha256": "a98a0753f44af70a5ee43518925058600007d02d22a8bde14c2b8cf3096aba82"
+      }
+    ]
+  }
+}

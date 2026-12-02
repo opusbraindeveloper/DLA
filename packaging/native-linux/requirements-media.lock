@@ -1,0 +1,4 @@
+# Optional private media build input; requires Python >=3.11.
+# Prepare from the exact upstream input with prepare_media_wheel.py.
+# Wheel build: 2dla
+yt-dlp==2026.10.26 --hash=sha256:a9e0dd653738374c5d2487fcf215dfe587eb8e9f7af2d680dfd1e88e4125f1b5
