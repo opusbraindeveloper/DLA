@@ -17,3 +17,5 @@ After a basic YouTube download failed in testing, the project prioritized comple
 ## Anyone can continue the project
 
 You are welcome to fork DLA, finish the original vision, take it in a different direction, or publish your own version. The **MIT license** grants permission to use, modify and redistribute the project, including commercially, with the copyright and license notices preserved in copies or substantial portions. That permission is already granted by the license. Third-party components and downloaded material keep their own terms. [Project license](../LICENSE) · [Source for the published release](https://github.com/opusbraindeveloper/DLA/tree/v0.3.0-dev16-youtube4)
+
+[Build and continuation guide](continuity.md)

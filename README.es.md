@@ -6,7 +6,7 @@ DLA es una aplicación de escritorio de código abierto para guardar **vídeos p
 
 **[Descargar el instalador para Ubuntu](https://github.com/opusbraindeveloper/DLA/releases/latest)** · [Código de esta versión](https://github.com/opusbraindeveloper/DLA/tree/v0.3.0-dev16-youtube4) · [Capturas en español e inglés](docs/capturas/README.md)
 
-[Visión original y cómo continuar DLA](docs/vision.es.md)
+[Visión original y cómo continuar DLA](docs/vision.es.md) · [Compilar y retomar DLA](docs/continuidad.es.md)
 
 ![DLA revisando un vídeo público de YouTube, con miniatura y selector de calidad](docs/capturas/review-es.png)
 

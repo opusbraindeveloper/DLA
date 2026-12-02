@@ -15,3 +15,5 @@ Depois que um download básico do YouTube falhou nos testes, o projeto priorizou
 ## Qualquer pessoa pode continuar o DLA
 
 Você pode criar um fork, realizar a visão original, seguir outra direção ou publicar sua própria versão. A **licença MIT** permite usar, modificar e redistribuir o projeto, inclusive comercialmente, preservando o aviso de direitos autorais e a licença nas cópias ou partes substanciais. A própria licença já concede essa permissão. Componentes de terceiros e arquivos baixados mantêm seus próprios termos. [Licença do projeto](../LICENSE) · [Código da versão publicada](https://github.com/opusbraindeveloper/DLA/tree/v0.3.0-dev16-youtube4)
+
+[Guia de compilação e continuidade (EN / ES)](continuity.md)
